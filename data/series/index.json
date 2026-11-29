@@ -4,8 +4,8 @@
  "series": [
   {
    "name": "addr_balance_count",
-   "points": 5978,
-   "bytes": 140512,
+   "points": 5979,
+   "bytes": 140536,
    "url": "series/addr_balance_count.json"
   },
   {
@@ -22,20 +22,20 @@
   },
   {
    "name": "issuance_usd",
-   "points": 5977,
-   "bytes": 154358,
+   "points": 5978,
+   "bytes": 154384,
    "url": "series/issuance_usd.json"
   },
   {
    "name": "market_cap",
-   "points": 5977,
-   "bytes": 163321,
+   "points": 5978,
+   "bytes": 163350,
    "url": "series/market_cap.json"
   },
   {
    "name": "mvrv",
-   "points": 5977,
-   "bytes": 155302,
+   "points": 5978,
+   "bytes": 155328,
    "url": "series/mvrv.json"
   },
   {
@@ -46,8 +46,8 @@
   },
   {
    "name": "price_cm",
-   "points": 5977,
-   "bytes": 154628,
+   "points": 5978,
+   "bytes": 154654,
    "url": "series/price_cm.json"
   },
   {
@@ -58,8 +58,8 @@
   },
   {
    "name": "supply_cm",
-   "points": 5978,
-   "bytes": 170570,
+   "points": 5979,
+   "bytes": 170599,
    "url": "series/supply_cm.json"
   },
   {
