@@ -1,14 +1,14 @@
 {
  "schema_version": "1.0",
- "checked_at": "2026-12-01T05:49:10+00:00",
+ "checked_at": "2026-12-02T02:37:33+00:00",
  "canonical": "blockchain",
  "shift_at_ingest": {
   "coinmetrics": 1
  },
  "checked": {
-  "coinmetrics": "2026-11-30",
-  "blockchain": "2026-11-28"
+  "blockchain": "2026-12-01",
+  "coinmetrics": "2026-12-02"
  },
  "best_extra_offset": 0,
- "mean_abs_pct_at_zero": 0.094
+ "mean_abs_pct_at_zero": 0.0954
 }
