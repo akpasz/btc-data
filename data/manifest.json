@@ -1,21 +1,21 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-02T06:57:29+00:00",
+ "generated_at": "2026-12-03T07:02:51+00:00",
  "sources": {
   "blockchain": {
    "status": "ok",
-   "fetched_at": "2026-12-02T02:09:21+00:00",
+   "fetched_at": "2026-12-03T07:02:51+00:00",
    "metrics": {
-    "supply": 6537,
-    "price": 6542,
-    "transactions": 6525,
-    "utxo_count": 6527,
-    "fees_usd": 6528,
-    "hash_rate": 6539,
-    "unique_addresses": 6511,
-    "tx_volume_usd": 5918
+    "transactions": 6526,
+    "tx_volume_usd": 5919,
+    "supply": 6538,
+    "fees_usd": 6529,
+    "price": 6543,
+    "hash_rate": 6540,
+    "unique_addresses": 6512,
+    "utxo_count": 6528
    },
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "source_url": "https://api.blockchain.info/charts/",
    "freshness": "current",
    "age_days": 1,
@@ -23,20 +23,20 @@
   },
   "coinmetrics": {
    "status": "ok",
-   "fetched_at": "2026-12-02T02:09:21+00:00",
+   "fetched_at": "2026-12-03T07:02:51+00:00",
    "metrics": {
-    "HashRate": 5982,
-    "CapMVRVCur": 5980,
-    "PriceUSD": 5981,
-    "AdrActCnt": 5982,
-    "TxCnt": 5982,
-    "ROI30d": 5951,
-    "AdrBalCnt": 5982,
-    "CapMrktCurUSD": 5980,
-    "IssTotUSD": 5981,
-    "SplyCur": 5981
+    "TxCnt": 5983,
+    "CapMrktCurUSD": 5982,
+    "IssTotUSD": 5982,
+    "CapMVRVCur": 5982,
+    "SplyCur": 5983,
+    "HashRate": 5983,
+    "AdrBalCnt": 5983,
+    "PriceUSD": 5982,
+    "AdrActCnt": 5983,
+    "ROI30d": 5952
    },
-   "last_date": "2026-12-02",
+   "last_date": "2026-12-03",
    "source_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics",
    "freshness": "current",
    "age_days": 0,
@@ -44,11 +44,11 @@
   },
   "coinbase": {
    "status": "ok",
-   "fetched_at": "2026-12-02T06:57:29+00:00",
+   "fetched_at": "2026-12-03T07:02:51+00:00",
    "metrics": {
-    "spot": 93
+    "spot": 94
    },
-   "last_date": "2026-12-02",
+   "last_date": "2026-12-03",
    "source_url": "https://api.coinbase.com/v2/prices/BTC-USD/spot",
    "freshness": "current",
    "age_days": 0,
@@ -56,11 +56,11 @@
   },
   "offshore_spot": {
    "status": "ok",
-   "fetched_at": "2026-12-02T02:09:21+00:00",
+   "fetched_at": "2026-12-03T07:02:51+00:00",
    "metrics": {
-    "close_usdt": 391
+    "close_usdt": 392
    },
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "source_url": "https://www.okx.com/api/v5/market/candles",
    "freshness": "current",
    "age_days": 1,
@@ -68,13 +68,13 @@
   },
   "mempool": {
    "status": "ok",
-   "fetched_at": "2026-12-02T06:57:29+00:00",
+   "fetched_at": "2026-12-03T07:02:51+00:00",
    "metrics": {
-    "difficulty": 86,
-    "fee_fastest_sat_vb": 93,
-    "hash_rate_ehs": 1188
+    "hash_rate_ehs": 1189,
+    "fee_fastest_sat_vb": 94,
+    "difficulty": 86
    },
-   "last_date": "2026-12-02",
+   "last_date": "2026-12-03",
    "source_url": "https://mempool.space/api/v1/",
    "freshness": "current",
    "age_days": 0,
@@ -82,11 +82,11 @@
   },
   "stablecoins": {
    "status": "ok",
-   "fetched_at": "2026-12-02T02:09:21+00:00",
+   "fetched_at": "2026-12-03T07:02:51+00:00",
    "metrics": {
-    "total_usd": 3291
+    "total_usd": 3292
    },
-   "last_date": "2026-12-02",
+   "last_date": "2026-12-03",
    "source_url": "https://stablecoins.llama.fi/stablecoincharts/all",
    "freshness": "current",
    "age_days": 0,
@@ -94,18 +94,18 @@
   },
   "fred": {
    "status": "ok",
-   "fetched_at": "2026-12-02T02:09:21+00:00",
+   "fetched_at": "2026-12-03T07:02:51+00:00",
    "metrics": {
+    "treasury_10y": 4480,
     "tga": 934,
-    "real_yield_10y": 4479,
     "m2": 214,
-    "treasury_10y": 4479,
     "walcl": 934,
-    "fed_funds_effective": 6543,
     "dollar_index_broad": 4458,
-    "rrp_on": 3307
+    "rrp_on": 3308,
+    "fed_funds_effective": 6544,
+    "real_yield_10y": 4480
    },
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "source_url": "https://fred.stlouisfed.org/",
    "freshness": "current",
    "age_days": 1,
@@ -113,11 +113,11 @@
   },
   "fear_greed": {
    "status": "ok",
-   "fetched_at": "2026-12-02T06:57:29+00:00",
+   "fetched_at": "2026-12-03T07:02:51+00:00",
    "metrics": {
-    "index": 3223
+    "index": 3224
    },
-   "last_date": "2026-12-02",
+   "last_date": "2026-12-03",
    "source_url": "https://api.alternative.me/fng/?limit=0&format=json",
    "freshness": "current",
    "age_days": 0,
@@ -125,11 +125,11 @@
   },
   "coingecko_global": {
    "status": "ok",
-   "fetched_at": "2026-12-02T06:57:29+00:00",
+   "fetched_at": "2026-12-03T07:02:51+00:00",
    "metrics": {
-    "btc_dominance_pct": 92
+    "btc_dominance_pct": 93
    },
-   "last_date": "2026-12-02",
+   "last_date": "2026-12-03",
    "source_url": "https://api.coingecko.com/api/v3/global",
    "freshness": "current",
    "age_days": 0,
@@ -137,119 +137,119 @@
   },
   "derivatives": {
    "status": "ok",
-   "fetched_at": "2026-12-02T06:57:29+00:00",
+   "fetched_at": "2026-12-03T07:02:51+00:00",
    "metrics": {
-    "deribit_atm_iv_30d": 92,
-    "deribit_term_slope_30_180_pts": 91,
-    "cme_btc_leveraged_short": 14,
-    "deribit_butterfly_25d_pts": 92,
-    "deribit_atm_iv_7d": 91,
-    "deribit_basis_90d_ann_pct": 92,
-    "deribit_atm_iv_90d": 91,
-    "deribit_skew_25d_pts": 92,
-    "okx_open_interest_usd": 271,
     "cme_btc_open_interest_contracts": 14,
-    "deribit_putcall_oi_ratio": 92,
-    "deribit_atm_iv_180d": 91,
-    "deribit_dvol_close": 1092,
-    "cme_btc_leveraged_long": 14,
-    "deribit_funding_8h_daily_mean": 453,
-    "cme_btc_leveraged_net": 14
+    "deribit_atm_iv_7d": 92,
+    "deribit_dvol_close": 1093,
+    "cme_btc_leveraged_short": 14,
+    "okx_open_interest_usd": 272,
+    "deribit_funding_8h_daily_mean": 454,
+    "deribit_butterfly_25d_pts": 93,
+    "deribit_atm_iv_30d": 93,
+    "deribit_atm_iv_180d": 92,
+    "deribit_skew_25d_pts": 93,
+    "deribit_putcall_oi_ratio": 93,
+    "cme_btc_leveraged_net": 14,
+    "deribit_basis_90d_ann_pct": 93,
+    "deribit_atm_iv_90d": 92,
+    "deribit_term_slope_30_180_pts": 92,
+    "cme_btc_leveraged_long": 14
    },
-   "last_date": "2026-12-02",
+   "last_date": "2026-12-03",
    "source_url": "Deribit, OKX, CFTC public endpoints",
    "freshness": "current",
    "age_days": 0,
    "expected_max_age_days": 2,
    "term_structure": {
-    "as_of": "2026-12-02T06:57:29+00:00",
+    "as_of": "2026-12-03T07:02:51+00:00",
     "curve": [
      {
-      "expiry": "2026-12-04",
+      "expiry": "2026-12-05",
       "days": 2.0,
-      "atm_iv": 45.94,
-      "n_strikes": 72
+      "atm_iv": 62.73,
+      "n_strikes": 48
      },
      {
-      "expiry": "2026-12-05",
+      "expiry": "2026-12-06",
       "days": 3.0,
-      "atm_iv": 45.95,
+      "atm_iv": 53.9,
       "n_strikes": 46
      },
      {
       "expiry": "2026-12-11",
-      "days": 9.0,
-      "atm_iv": 46.34,
+      "days": 8.0,
+      "atm_iv": 53.91,
       "n_strikes": 42
      },
      {
       "expiry": "2026-12-18",
-      "days": 16.0,
-      "atm_iv": 45.05,
-      "n_strikes": 32
+      "days": 15.0,
+      "atm_iv": 51.18,
+      "n_strikes": 34
      },
      {
       "expiry": "2026-12-25",
-      "days": 23.0,
-      "atm_iv": 43.57,
+      "days": 22.0,
+      "atm_iv": 49.18,
       "n_strikes": 126
      },
      {
       "expiry": "2027-01-29",
-      "days": 58.0,
-      "atm_iv": 42.42,
-      "n_strikes": 124
+      "days": 57.0,
+      "atm_iv": 47.3,
+      "n_strikes": 126
      },
      {
       "expiry": "2027-02-26",
-      "days": 86.0,
-      "atm_iv": 42.44,
-      "n_strikes": 68
+      "days": 85.0,
+      "atm_iv": 46.48,
+      "n_strikes": 72
      },
      {
       "expiry": "2027-03-26",
-      "days": 114.0,
-      "atm_iv": 42.9,
+      "days": 113.0,
+      "atm_iv": 46.3,
       "n_strikes": 104
      },
      {
       "expiry": "2027-06-25",
-      "days": 205.0,
-      "atm_iv": 43.49,
+      "days": 204.0,
+      "atm_iv": 45.51,
       "n_strikes": 108
      },
      {
       "expiry": "2027-09-24",
-      "days": 296.0,
-      "atm_iv": 43.72,
+      "days": 295.0,
+      "atm_iv": 45.09,
       "n_strikes": 118
      }
     ],
     "at_tenor": {
-     "7": 46.21,
-     "30": 43.34,
-     "90": 42.51,
-     "180": 43.33
+     "7": 53.91,
+     "30": 48.75,
+     "90": 46.45,
+     "180": 45.72
     },
     "note": "ATM IV per listed expiry (50-delta by interpolation, r=0); tenor values interpolated in days, never extrapolated. Slope is 180-day minus 30-day ATM IV in vol points: positive is the normal contango of a calm surface, negative (inverted) marks stress."
    }
   },
   "relative": {
    "status": "ok",
-   "fetched_at": "2026-12-02T02:09:21+00:00",
+   "fetched_at": "2026-12-03T07:02:51+00:00",
    "metrics": {
     "sp500_dividend_monthly": 213,
-    "gold_usd_monthly": 214,
-    "eth_usd": 3851,
-    "sol_usd": 1995,
+    "sol_usd": 1996,
+    "nasdaq_daily": 4508,
+    "silver_usd_monthly": 215,
+    "eth_usd": 3852,
+    "sp500_daily": 2576,
     "sp500_monthly": 215,
-    "nasdaq_daily": 4506,
-    "btc_usd": 4154,
-    "sp500_daily": 2574,
-    "silver_usd_monthly": 214,
-    "paxg_usd": 574
+    "btc_usd": 4155,
+    "paxg_usd": 575,
+    "gold_usd_monthly": 215
    },
-   "last_date": "2026-12-02",
+   "last_date": "2026-12-03",
    "source_url": "Coinbase Exchange, FRED, World Bank",
    "freshness": "current",
    "age_days": 0,
@@ -269,7 +269,7 @@
   },
   "etf_flows": {
    "status": "partial",
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-03",
    "issuers_ok": [
     "IBIT",
     "ARKB",
@@ -281,10 +281,10 @@
    ],
    "pending": [],
    "note": "flows derive from daily differences and start accumulating from the first successful run",
-   "fetched_at": "2026-12-02T02:09:21+00:00",
+   "fetched_at": "2026-12-03T07:02:51+00:00",
    "source_url": "issuer disclosures",
    "freshness": "current",
-   "age_days": 1,
+   "age_days": 0,
    "expected_max_age_days": 4
   },
   "etf_quarterly": {
@@ -300,27 +300,27 @@
    ],
    "errors": [],
    "last_date": "2026-09-30",
-   "fetched_at": "2026-12-02T02:09:21+00:00",
+   "fetched_at": "2026-12-03T07:02:51+00:00",
    "source_url": "https://data.sec.gov/api/xbrl/companyfacts/",
    "freshness": "current",
-   "age_days": 63,
+   "age_days": 64,
    "expected_max_age_days": 135
   },
   "macro": {
    "status": "ok",
-   "fetched_at": "2026-12-02T02:09:21+00:00",
+   "fetched_at": "2026-12-03T07:02:51+00:00",
    "metrics": {
-    "vix_daily": 4287,
-    "treasury_2y": 4229,
-    "fed_funds_daily": 6178,
+    "fed_funds_daily": 6179,
     "tga_weekly": 882,
-    "rrp_daily": 3304,
-    "hy_spread_daily": 850,
-    "breakeven_10y_daily": 4229,
+    "vix_daily": 4288,
+    "breakeven_10y_daily": 4231,
+    "treasury_2y": 4230,
+    "hy_spread_daily": 851,
+    "m2_monthly": 202,
     "fed_assets_weekly": 882,
-    "m2_monthly": 202
+    "rrp_daily": 3305
    },
-   "last_date": "2026-12-01",
+   "last_date": "2026-12-02",
    "source_url": "https://fred.stlouisfed.org/",
    "freshness": "current",
    "age_days": 1,
@@ -340,10 +340,10 @@
   },
   "lppls": {
    "status": "ok",
-   "fetched_at": "2026-12-02T02:09:21+00:00",
+   "fetched_at": "2026-12-03T07:02:51+00:00",
    "source_url": "computed from the blockchain.com daily price series",
-   "last_date": "2026-12-01",
-   "points": 5083,
+   "last_date": "2026-12-02",
+   "points": 5084,
    "today": {
     "pos": 0.0,
     "neg": 0.0,
@@ -359,19 +359,31 @@
   }
  },
  "ok": [
+  "blockchain",
   "coinbase",
   "coingecko_global",
+  "coinmetrics",
   "derivatives",
+  "etf_flows",
+  "etf_quarterly",
   "fear_greed",
-  "mempool"
+  "fred",
+  "lppls",
+  "macro",
+  "mempool",
+  "offshore_spot",
+  "relative",
+  "stablecoins"
  ],
  "errors": [],
  "stale": [],
- "health": "all 5 sources refreshed",
+ "health": "all 15 sources refreshed",
  "health_state": "ok",
  "health_note": "errors are sources with no usable value; stale are sources that did not refresh but still serve a value inside their expected age",
- "run_mode": "intraday",
- "degraded_sources": [],
+ "run_mode": "full",
+ "degraded_sources": [
+  "etf_flows"
+ ],
  "align": "ok",
  "kpis": "ok",
  "slim": "ok",
@@ -384,12 +396,5 @@
  "registry": "ok",
  "portfolio": "ok",
  "glance": "ok",
- "ledger": "ok",
- "refreshed_this_run": [
-  "coinbase",
-  "coingecko_global",
-  "derivatives",
-  "fear_greed",
-  "mempool"
- ]
+ "ledger": "ok"
 }
