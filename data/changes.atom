@@ -5,7 +5,20 @@
   <id>tag:cryptoexponentials.com,2026:snapshot-feed</id>
   <link href="https://cryptoexponentials.com/tools/"/>
   <link rel="self" href="https://akpasz.github.io/btc-data/data/changes.atom"/>
-  <updated>2026-12-07T13:34:05Z</updated>
+  <updated>2026-12-07T19:24:58Z</updated>
+  <entry>
+    <title>Snapshot 2026-12-06</title>
+    <id>tag:cryptoexponentials.com,2026:snapshot:2026-12-06</id>
+    <updated>2026-12-07T19:24:58Z</updated>
+    <link href="https://cryptoexponentials.com/tools/"/>
+    <content type="text">Price 43,020 (-4.8% vs 2026-12-05)
+Metcalfe, validated 2017 79,550 (+0.0% vs 2026-12-05)
+Metcalfe, reference 2011 140,738 (+0.0% vs 2026-12-05)
+Power-law level 144,337 (+0.0% vs 2026-12-05)
+Realised price 51,799 (-0.5% vs 2026-12-05)
+Valuation state very cheap (composite 3)
+Crowding composite 33</content>
+  </entry>
   <entry>
     <title>Snapshot 2026-12-05</title>
     <id>tag:cryptoexponentials.com,2026:snapshot:2026-12-05</id>
@@ -765,25 +778,12 @@ Crowding composite 52</content>
     <id>tag:cryptoexponentials.com,2026:snapshot:2026-09-17</id>
     <updated>2026-09-19T04:41:08Z</updated>
     <link href="https://cryptoexponentials.com/tools/"/>
-    <content type="text">Price 76,142 (+0.7% vs 2026-09-16)
-Metcalfe, validated 2017 77,224 (+0.0% vs 2026-09-16)
-Metcalfe, reference 2011 137,647 (+0.0% vs 2026-09-16)
-Power-law level 137,799 (+0.1% vs 2026-09-16)
-Realised price 53,207 (-0.0% vs 2026-09-16)
+    <content type="text">Price 76,142
+Metcalfe, validated 2017 77,224
+Metcalfe, reference 2011 137,647
+Power-law level 137,799
+Realised price 53,207
 Valuation state average (composite 35)
 Crowding composite 49</content>
-  </entry>
-  <entry>
-    <title>Snapshot 2026-09-16</title>
-    <id>tag:cryptoexponentials.com,2026:snapshot:2026-09-16</id>
-    <updated>2026-09-18T04:47:28Z</updated>
-    <link href="https://cryptoexponentials.com/tools/"/>
-    <content type="text">Price 75,609
-Metcalfe, validated 2017 77,195
-Metcalfe, reference 2011 137,607
-Power-law level 137,715
-Realised price 53,210
-Valuation state average (composite 34)
-Crowding composite 48</content>
   </entry>
 </feed>
