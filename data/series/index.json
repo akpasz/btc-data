@@ -4,86 +4,86 @@
  "series": [
   {
    "name": "addr_balance_count",
-   "points": 5987,
-   "bytes": 140728,
+   "points": 5988,
+   "bytes": 140752,
    "url": "series/addr_balance_count.json"
   },
   {
    "name": "fees_usd",
-   "points": 6533,
-   "bytes": 163589,
+   "points": 6534,
+   "bytes": 163615,
    "url": "series/fees_usd.json"
   },
   {
    "name": "hash_rate",
-   "points": 6544,
-   "bytes": 170469,
+   "points": 6545,
+   "bytes": 170494,
    "url": "series/hash_rate.json"
   },
   {
    "name": "issuance_usd",
-   "points": 5986,
-   "bytes": 154588,
+   "points": 5987,
+   "bytes": 154614,
    "url": "series/issuance_usd.json"
   },
   {
    "name": "market_cap",
-   "points": 5986,
-   "bytes": 163579,
+   "points": 5987,
+   "bytes": 163607,
    "url": "series/market_cap.json"
   },
   {
    "name": "mvrv",
-   "points": 5986,
-   "bytes": 155537,
+   "points": 5987,
+   "bytes": 155564,
    "url": "series/mvrv.json"
   },
   {
    "name": "price",
-   "points": 6547,
-   "bytes": 144797,
+   "points": 6548,
+   "bytes": 144820,
    "url": "series/price.json"
   },
   {
    "name": "price_cm",
-   "points": 5986,
-   "bytes": 154858,
+   "points": 5987,
+   "bytes": 154884,
    "url": "series/price_cm.json"
   },
   {
    "name": "supply",
-   "points": 6542,
-   "bytes": 163004,
+   "points": 6543,
+   "bytes": 163032,
    "url": "series/supply.json"
   },
   {
    "name": "supply_cm",
-   "points": 5987,
-   "bytes": 170829,
+   "points": 5988,
+   "bytes": 170858,
    "url": "series/supply_cm.json"
   },
   {
    "name": "transactions",
-   "points": 6530,
-   "bytes": 139702,
+   "points": 6531,
+   "bytes": 139724,
    "url": "series/transactions.json"
   },
   {
    "name": "tx_volume_usd",
-   "points": 5923,
-   "bytes": 152966,
+   "points": 5924,
+   "bytes": 152993,
    "url": "series/tx_volume_usd.json"
   },
   {
    "name": "unique_addresses",
-   "points": 6516,
-   "bytes": 140175,
+   "points": 6517,
+   "bytes": 140197,
    "url": "series/unique_addresses.json"
   },
   {
    "name": "utxo_count",
-   "points": 6532,
-   "bytes": 154739,
+   "points": 6533,
+   "bytes": 154764,
    "url": "series/utxo_count.json"
   }
  ]
