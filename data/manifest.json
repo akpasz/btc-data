@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-09T20:44:56+00:00",
+ "generated_at": "2026-12-10T03:08:55+00:00",
  "sources": {
   "blockchain": {
    "status": "ok",
@@ -44,11 +44,11 @@
   },
   "coinbase": {
    "status": "ok",
-   "fetched_at": "2026-12-09T20:44:56+00:00",
+   "fetched_at": "2026-12-10T03:08:55+00:00",
    "metrics": {
-    "spot": 100
+    "spot": 101
    },
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "source_url": "https://api.coinbase.com/v2/prices/BTC-USD/spot",
    "freshness": "current",
    "age_days": 0,
@@ -68,13 +68,13 @@
   },
   "mempool": {
    "status": "ok",
-   "fetched_at": "2026-12-09T20:44:56+00:00",
+   "fetched_at": "2026-12-10T03:08:55+00:00",
    "metrics": {
-    "hash_rate_ehs": 1195,
-    "fee_fastest_sat_vb": 100,
+    "fee_fastest_sat_vb": 101,
+    "hash_rate_ehs": 1196,
     "difficulty": 86
    },
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "source_url": "https://mempool.space/api/v1/",
    "freshness": "current",
    "age_days": 0,
@@ -113,11 +113,11 @@
   },
   "fear_greed": {
    "status": "ok",
-   "fetched_at": "2026-12-09T20:44:56+00:00",
+   "fetched_at": "2026-12-10T03:08:55+00:00",
    "metrics": {
-    "index": 3230
+    "index": 3231
    },
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "source_url": "https://api.alternative.me/fng/?limit=0&format=json",
    "freshness": "current",
    "age_days": 0,
@@ -125,11 +125,11 @@
   },
   "coingecko_global": {
    "status": "ok",
-   "fetched_at": "2026-12-09T20:44:56+00:00",
+   "fetched_at": "2026-12-10T03:08:55+00:00",
    "metrics": {
-    "btc_dominance_pct": 99
+    "btc_dominance_pct": 100
    },
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "source_url": "https://api.coingecko.com/api/v3/global",
    "freshness": "current",
    "age_days": 0,
@@ -137,93 +137,93 @@
   },
   "derivatives": {
    "status": "ok",
-   "fetched_at": "2026-12-09T20:44:56+00:00",
+   "fetched_at": "2026-12-10T03:08:55+00:00",
    "metrics": {
-    "deribit_skew_25d_pts": 99,
-    "deribit_term_slope_30_180_pts": 98,
-    "deribit_funding_8h_daily_mean": 460,
-    "deribit_atm_iv_7d": 98,
-    "okx_open_interest_usd": 279,
-    "deribit_atm_iv_90d": 98,
-    "deribit_basis_90d_ann_pct": 99,
+    "deribit_atm_iv_30d": 100,
+    "deribit_butterfly_25d_pts": 100,
+    "deribit_funding_8h_daily_mean": 461,
+    "deribit_dvol_close": 1100,
     "cme_btc_leveraged_short": 15,
-    "deribit_atm_iv_30d": 99,
-    "cme_btc_leveraged_long": 15,
-    "deribit_putcall_oi_ratio": 99,
-    "deribit_butterfly_25d_pts": 99,
-    "deribit_dvol_close": 1099,
+    "deribit_putcall_oi_ratio": 100,
     "cme_btc_open_interest_contracts": 15,
-    "cme_btc_leveraged_net": 15,
-    "deribit_atm_iv_180d": 98
+    "okx_open_interest_usd": 279,
+    "deribit_atm_iv_90d": 99,
+    "deribit_term_slope_30_180_pts": 99,
+    "deribit_atm_iv_180d": 99,
+    "deribit_atm_iv_7d": 99,
+    "cme_btc_leveraged_long": 15,
+    "deribit_skew_25d_pts": 100,
+    "deribit_basis_90d_ann_pct": 100,
+    "cme_btc_leveraged_net": 15
    },
-   "last_date": "2026-12-09",
+   "last_date": "2026-12-10",
    "source_url": "Deribit, OKX, CFTC public endpoints",
    "freshness": "current",
    "age_days": 0,
    "expected_max_age_days": 2,
    "term_structure": {
-    "as_of": "2026-12-09T20:44:56+00:00",
+    "as_of": "2026-12-10T03:08:55+00:00",
     "curve": [
      {
       "expiry": "2026-12-12",
-      "days": 2.5,
-      "atm_iv": 77.32,
+      "days": 2.2,
+      "atm_iv": 81.1,
       "n_strikes": 46
      },
      {
       "expiry": "2026-12-13",
-      "days": 3.5,
-      "atm_iv": 68.7,
+      "days": 3.2,
+      "atm_iv": 71.56,
       "n_strikes": 42
      },
      {
       "expiry": "2026-12-18",
-      "days": 8.5,
-      "atm_iv": 71.21,
+      "days": 8.2,
+      "atm_iv": 73.41,
       "n_strikes": 72
      },
      {
       "expiry": "2026-12-25",
-      "days": 15.5,
-      "atm_iv": 67.07,
+      "days": 15.2,
+      "atm_iv": 68.75,
       "n_strikes": 146
      },
      {
       "expiry": "2027-01-29",
-      "days": 50.5,
-      "atm_iv": 62.06,
+      "days": 50.2,
+      "atm_iv": 63.3,
       "n_strikes": 152
      },
      {
       "expiry": "2027-02-26",
-      "days": 78.5,
-      "atm_iv": 59.78,
+      "days": 78.2,
+      "atm_iv": 60.85,
       "n_strikes": 100
      },
      {
       "expiry": "2027-03-26",
-      "days": 106.5,
-      "atm_iv": 58.76,
+      "days": 106.2,
+      "atm_iv": 59.62,
       "n_strikes": 122
      },
      {
       "expiry": "2027-06-25",
-      "days": 197.5,
-      "atm_iv": 56.8,
+      "days": 197.2,
+      "atm_iv": 57.43,
       "n_strikes": 128
      },
      {
       "expiry": "2027-09-24",
-      "days": 288.5,
-      "atm_iv": 56.03,
+      "days": 288.2,
+      "atm_iv": 56.56,
       "n_strikes": 134
      }
     ],
     "at_tenor": {
-     "7": 70.46,
-     "30": 64.99,
-     "90": 59.36,
-     "180": 57.18
+     "7": 72.97,
+     "30": 66.45,
+     "90": 60.33,
+     "180": 57.84
     },
     "note": "ATM IV per listed expiry (50-delta by interpolation, r=0); tenor values interpolated in days, never extrapolated. Slope is 180-day minus 30-day ATM IV in vol points: positive is the normal contango of a calm surface, negative (inverted) marks stress."
    }
@@ -353,31 +353,19 @@
   }
  },
  "ok": [
-  "blockchain",
   "coinbase",
   "coingecko_global",
-  "coinmetrics",
   "derivatives",
-  "etf_flows",
-  "etf_quarterly",
   "fear_greed",
-  "fred",
-  "lppls",
-  "macro",
-  "mempool",
-  "offshore_spot",
-  "relative",
-  "stablecoins"
+  "mempool"
  ],
  "errors": [],
  "stale": [],
- "health": "all 15 sources refreshed",
+ "health": "all 5 sources refreshed",
  "health_state": "ok",
  "health_note": "errors are sources with no usable value; stale are sources that did not refresh but still serve a value inside their expected age",
- "run_mode": "full",
- "degraded_sources": [
-  "etf_flows"
- ],
+ "run_mode": "intraday",
+ "degraded_sources": [],
  "align": "ok",
  "kpis": "ok",
  "slim": "ok",
@@ -390,5 +378,12 @@
  "registry": "ok",
  "portfolio": "ok",
  "glance": "ok",
- "ledger": "ok"
+ "ledger": "ok",
+ "refreshed_this_run": [
+  "coinbase",
+  "coingecko_global",
+  "derivatives",
+  "fear_greed",
+  "mempool"
+ ]
 }
