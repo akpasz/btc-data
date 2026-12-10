@@ -5,11 +5,11 @@
   <id>tag:cryptoexponentials.com,2026:snapshot-feed</id>
   <link href="https://cryptoexponentials.com/tools/"/>
   <link rel="self" href="https://akpasz.github.io/btc-data/data/changes.atom"/>
-  <updated>2026-12-10T03:09:08Z</updated>
+  <updated>2026-12-10T18:19:47Z</updated>
   <entry>
     <title>Snapshot 2026-12-08</title>
     <id>tag:cryptoexponentials.com,2026:snapshot:2026-12-08</id>
-    <updated>2026-12-10T03:09:08Z</updated>
+    <updated>2026-12-10T18:19:47Z</updated>
     <link href="https://cryptoexponentials.com/tools/"/>
     <content type="text">Price 47,490 (+2.3% vs 2026-12-07)
 Metcalfe, validated 2017 79,588 (+0.0% vs 2026-12-07)
@@ -17,7 +17,7 @@ Metcalfe, reference 2011 140,791 (+0.0% vs 2026-12-07)
 Power-law level 144,444 (+0.0% vs 2026-12-07)
 Realised price 51,652 (-0.2% vs 2026-12-07)
 Valuation state very cheap (composite 7)
-Crowding composite 32</content>
+Crowding composite 35</content>
   </entry>
   <entry>
     <title>Snapshot 2026-12-07</title>
