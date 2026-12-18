@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-17T22:08:29+00:00",
+ "generated_at": "2026-12-18T05:28:08+00:00",
  "sources": {
   "blockchain": {
    "status": "ok",
@@ -44,11 +44,11 @@
   },
   "coinbase": {
    "status": "ok",
-   "fetched_at": "2026-12-17T22:08:29+00:00",
+   "fetched_at": "2026-12-18T05:28:08+00:00",
    "metrics": {
-    "spot": 108
+    "spot": 109
    },
-   "last_date": "2026-12-17",
+   "last_date": "2026-12-18",
    "source_url": "https://api.coinbase.com/v2/prices/BTC-USD/spot",
    "freshness": "current",
    "age_days": 0,
@@ -68,13 +68,13 @@
   },
   "mempool": {
    "status": "ok",
-   "fetched_at": "2026-12-17T22:08:29+00:00",
+   "fetched_at": "2026-12-18T05:28:08+00:00",
    "metrics": {
     "difficulty": 87,
-    "fee_fastest_sat_vb": 108,
-    "hash_rate_ehs": 1203
+    "hash_rate_ehs": 1204,
+    "fee_fastest_sat_vb": 109
    },
-   "last_date": "2026-12-17",
+   "last_date": "2026-12-18",
    "source_url": "https://mempool.space/api/v1/",
    "freshness": "current",
    "age_days": 0,
@@ -113,23 +113,23 @@
   },
   "fear_greed": {
    "status": "ok",
-   "fetched_at": "2026-12-17T22:08:29+00:00",
+   "fetched_at": "2026-12-18T05:28:08+00:00",
    "metrics": {
     "index": 3238
    },
    "last_date": "2026-12-17",
    "source_url": "https://api.alternative.me/fng/?limit=0&format=json",
    "freshness": "current",
-   "age_days": 0,
+   "age_days": 1,
    "expected_max_age_days": 2
   },
   "coingecko_global": {
    "status": "ok",
-   "fetched_at": "2026-12-17T22:08:29+00:00",
+   "fetched_at": "2026-12-18T05:28:08+00:00",
    "metrics": {
-    "btc_dominance_pct": 107
+    "btc_dominance_pct": 108
    },
-   "last_date": "2026-12-17",
+   "last_date": "2026-12-18",
    "source_url": "https://api.coingecko.com/api/v3/global",
    "freshness": "current",
    "age_days": 0,
@@ -137,99 +137,99 @@
   },
   "derivatives": {
    "status": "ok",
-   "fetched_at": "2026-12-17T22:08:29+00:00",
+   "fetched_at": "2026-12-18T05:28:08+00:00",
    "metrics": {
-    "deribit_skew_25d_pts": 107,
-    "deribit_term_slope_30_180_pts": 106,
-    "deribit_atm_iv_90d": 106,
-    "cme_btc_open_interest_contracts": 17,
+    "deribit_basis_90d_ann_pct": 108,
+    "deribit_atm_iv_7d": 107,
     "cme_btc_leveraged_long": 17,
-    "deribit_funding_8h_daily_mean": 468,
-    "deribit_butterfly_25d_pts": 107,
-    "cme_btc_leveraged_short": 17,
-    "deribit_dvol_close": 1107,
+    "deribit_butterfly_25d_pts": 108,
+    "deribit_skew_25d_pts": 108,
+    "deribit_funding_8h_daily_mean": 469,
+    "deribit_term_slope_30_180_pts": 107,
+    "deribit_atm_iv_90d": 107,
+    "deribit_atm_iv_180d": 107,
     "okx_open_interest_usd": 287,
+    "cme_btc_open_interest_contracts": 17,
+    "deribit_dvol_close": 1108,
+    "deribit_atm_iv_30d": 108,
+    "cme_btc_leveraged_short": 17,
     "cme_btc_leveraged_net": 17,
-    "deribit_atm_iv_30d": 107,
-    "deribit_atm_iv_180d": 106,
-    "deribit_atm_iv_7d": 106,
-    "deribit_basis_90d_ann_pct": 107,
-    "deribit_putcall_oi_ratio": 107
+    "deribit_putcall_oi_ratio": 108
    },
-   "last_date": "2026-12-17",
+   "last_date": "2026-12-18",
    "source_url": "Deribit, OKX, CFTC public endpoints",
    "freshness": "current",
    "age_days": 0,
    "expected_max_age_days": 2,
    "term_structure": {
-    "as_of": "2026-12-17T22:08:29+00:00",
+    "as_of": "2026-12-18T05:28:08+00:00",
     "curve": [
      {
       "expiry": "2026-12-20",
-      "days": 2.4,
-      "atm_iv": 55.5,
+      "days": 2.1,
+      "atm_iv": 61.13,
       "n_strikes": 44
      },
      {
       "expiry": "2026-12-21",
-      "days": 3.4,
-      "atm_iv": 57.64,
+      "days": 3.1,
+      "atm_iv": 62.37,
       "n_strikes": 36
      },
      {
       "expiry": "2026-12-25",
-      "days": 7.4,
-      "atm_iv": 65.57,
+      "days": 7.1,
+      "atm_iv": 68.24,
       "n_strikes": 148
      },
      {
       "expiry": "2027-01-01",
-      "days": 14.4,
-      "atm_iv": 65.26,
+      "days": 14.1,
+      "atm_iv": 66.86,
       "n_strikes": 42
      },
      {
       "expiry": "2027-01-08",
-      "days": 21.4,
-      "atm_iv": 64.19,
+      "days": 21.1,
+      "atm_iv": 65.67,
       "n_strikes": 20
      },
      {
       "expiry": "2027-01-29",
-      "days": 42.4,
-      "atm_iv": 63.9,
+      "days": 42.1,
+      "atm_iv": 64.92,
       "n_strikes": 152
      },
      {
       "expiry": "2027-02-26",
-      "days": 70.4,
-      "atm_iv": 61.81,
+      "days": 70.1,
+      "atm_iv": 62.77,
       "n_strikes": 100
      },
      {
       "expiry": "2027-03-26",
-      "days": 98.4,
-      "atm_iv": 61.03,
+      "days": 98.1,
+      "atm_iv": 61.9,
       "n_strikes": 124
      },
      {
       "expiry": "2027-06-25",
-      "days": 189.4,
-      "atm_iv": 58.08,
+      "days": 189.1,
+      "atm_iv": 58.43,
       "n_strikes": 128
      },
      {
       "expiry": "2027-09-24",
-      "days": 280.4,
-      "atm_iv": 57.1,
+      "days": 280.1,
+      "atm_iv": 57.45,
       "n_strikes": 134
      }
     ],
     "at_tenor": {
-     "7": 64.78,
-     "30": 64.07,
-     "90": 61.26,
-     "180": 58.38
+     "7": 68.09,
+     "30": 65.35,
+     "90": 62.15,
+     "180": 58.78
     },
     "note": "ATM IV per listed expiry (50-delta by interpolation, r=0); tenor values interpolated in days, never extrapolated. Slope is 180-day minus 30-day ATM IV in vol points: positive is the normal contango of a calm surface, negative (inverted) marks stress."
    }
