@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2027-01-02T06:27:25+00:00",
+ "generated_at": "2027-01-02T16:19:04+00:00",
  "sources": {
   "blockchain": {
    "status": "ok",
@@ -44,7 +44,7 @@
   },
   "coinbase": {
    "status": "ok",
-   "fetched_at": "2027-01-02T06:27:25+00:00",
+   "fetched_at": "2027-01-02T16:19:04+00:00",
    "metrics": {
     "spot": 124
    },
@@ -68,7 +68,7 @@
   },
   "mempool": {
    "status": "ok",
-   "fetched_at": "2027-01-02T06:27:25+00:00",
+   "fetched_at": "2027-01-02T16:19:04+00:00",
    "metrics": {
     "hash_rate_ehs": 1219,
     "difficulty": 88,
@@ -113,7 +113,7 @@
   },
   "fear_greed": {
    "status": "ok",
-   "fetched_at": "2027-01-02T06:27:25+00:00",
+   "fetched_at": "2027-01-02T16:19:04+00:00",
    "metrics": {
     "index": 3254
    },
@@ -124,37 +124,37 @@
    "expected_max_age_days": 2
   },
   "coingecko_global": {
-   "status": "ok",
-   "fetched_at": "2027-01-02T06:27:25+00:00",
-   "metrics": {
-    "btc_dominance_pct": 123
-   },
-   "last_date": "2027-01-02",
-   "source_url": "https://api.coingecko.com/api/v3/global",
-   "freshness": "current",
+   "status": "stale",
+   "error": "'btc'",
+   "fetched_at": "2027-01-02T16:19:04+00:00",
+   "source_url": "",
+   "kept_previous": true,
+   "previous_fetched_at": "2027-01-02T06:27:25+00:00",
+   "serving": "last good value, 0 day(s) old",
+   "freshness": "stale",
    "age_days": 0,
    "expected_max_age_days": 2
   },
   "derivatives": {
    "status": "ok",
-   "fetched_at": "2027-01-02T06:27:25+00:00",
+   "fetched_at": "2027-01-02T16:19:04+00:00",
    "metrics": {
-    "deribit_funding_8h_daily_mean": 484,
-    "cme_btc_leveraged_long": 20,
-    "cme_btc_leveraged_short": 20,
-    "deribit_term_slope_30_180_pts": 122,
     "deribit_atm_iv_90d": 122,
     "cme_btc_open_interest_contracts": 20,
-    "deribit_atm_iv_30d": 123,
+    "cme_btc_leveraged_short": 20,
+    "cme_btc_leveraged_long": 20,
+    "deribit_butterfly_25d_pts": 123,
     "deribit_skew_25d_pts": 123,
-    "deribit_basis_90d_ann_pct": 123,
+    "deribit_term_slope_30_180_pts": 122,
     "cme_btc_leveraged_net": 20,
+    "deribit_atm_iv_30d": 123,
+    "deribit_atm_iv_180d": 122,
     "deribit_dvol_close": 1123,
     "deribit_atm_iv_7d": 122,
     "deribit_putcall_oi_ratio": 123,
     "okx_open_interest_usd": 302,
-    "deribit_butterfly_25d_pts": 123,
-    "deribit_atm_iv_180d": 122
+    "deribit_basis_90d_ann_pct": 123,
+    "deribit_funding_8h_daily_mean": 484
    },
    "last_date": "2027-01-02",
    "source_url": "Deribit, OKX, CFTC public endpoints",
@@ -162,80 +162,80 @@
    "age_days": 0,
    "expected_max_age_days": 2,
    "term_structure": {
-    "as_of": "2027-01-02T06:27:25+00:00",
+    "as_of": "2027-01-02T16:19:04+00:00",
     "curve": [
      {
-      "expiry": "2027-01-04",
-      "days": 2.1,
-      "atm_iv": 60.92,
-      "n_strikes": 50
-     },
-     {
       "expiry": "2027-01-05",
-      "days": 3.1,
-      "atm_iv": 61.81,
+      "days": 2.7,
+      "atm_iv": 61.02,
       "n_strikes": 42
      },
      {
+      "expiry": "2027-01-06",
+      "days": 3.7,
+      "atm_iv": 60.35,
+      "n_strikes": 34
+     },
+     {
       "expiry": "2027-01-08",
-      "days": 6.1,
-      "atm_iv": 60.31,
+      "days": 5.7,
+      "atm_iv": 59.34,
       "n_strikes": 40
      },
      {
       "expiry": "2027-01-15",
-      "days": 13.1,
-      "atm_iv": 58.78,
+      "days": 12.7,
+      "atm_iv": 58.3,
       "n_strikes": 38
      },
      {
       "expiry": "2027-01-22",
-      "days": 20.1,
-      "atm_iv": 57.72,
+      "days": 19.7,
+      "atm_iv": 57.97,
       "n_strikes": 36
      },
      {
       "expiry": "2027-01-29",
-      "days": 27.1,
-      "atm_iv": 58.27,
+      "days": 26.7,
+      "atm_iv": 58.67,
       "n_strikes": 152
      },
      {
       "expiry": "2027-02-26",
-      "days": 55.1,
-      "atm_iv": 57.09,
+      "days": 54.7,
+      "atm_iv": 57.4,
       "n_strikes": 100
      },
      {
       "expiry": "2027-03-26",
-      "days": 83.1,
-      "atm_iv": 56.9,
+      "days": 82.7,
+      "atm_iv": 57.13,
       "n_strikes": 132
      },
      {
       "expiry": "2027-06-25",
-      "days": 174.1,
-      "atm_iv": 56.33,
+      "days": 173.7,
+      "atm_iv": 56.46,
       "n_strikes": 128
      },
      {
       "expiry": "2027-09-24",
-      "days": 265.1,
-      "atm_iv": 56.08,
+      "days": 264.7,
+      "atm_iv": 56.18,
       "n_strikes": 134
      },
      {
       "expiry": "2027-12-31",
-      "days": 363.1,
-      "atm_iv": 55.53,
+      "days": 362.7,
+      "atm_iv": 55.81,
       "n_strikes": 52
      }
     ],
     "at_tenor": {
-     "7": 60.11,
-     "30": 58.15,
-     "90": 56.86,
-     "180": 56.31
+     "7": 59.15,
+     "30": 58.52,
+     "90": 57.08,
+     "180": 56.44
     },
     "note": "ATM IV per listed expiry (50-delta by interpolation, r=0); tenor values interpolated in days, never extrapolated. Slope is 180-day minus 30-day ATM IV in vol points: positive is the normal contango of a calm surface, negative (inverted) marks stress."
    }
@@ -366,18 +366,21 @@
  },
  "ok": [
   "coinbase",
-  "coingecko_global",
   "derivatives",
   "fear_greed",
   "mempool"
  ],
  "errors": [],
- "stale": [],
- "health": "all 5 sources refreshed",
- "health_state": "ok",
+ "stale": [
+  "coingecko_global"
+ ],
+ "health": "4 of 5 sources refreshed; coingecko_global is 0 day(s) old",
+ "health_state": "stale",
  "health_note": "errors are sources with no usable value; stale are sources that did not refresh but still serve a value inside their expected age",
  "run_mode": "intraday",
- "degraded_sources": [],
+ "degraded_sources": [
+  "coingecko_global"
+ ],
  "align": "ok",
  "kpis": "ok",
  "slim": "ok",
